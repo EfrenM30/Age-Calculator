@@ -1,0 +1,36 @@
+*{
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background-color: rgb(239, 238, 238);
+}
+
+.container{
+    padding: 30px;
+    background-color: white;
+    text-align: center;
+    margin: 5% 30% 10% 30%;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+}
+
+input{
+    width: 240px;
+    height: 20ox;
+    
+}
+
+button{
+    margin-top: 7px;
+    background-color: rgb(5, 227, 5);
+    border: none;
+    width: 200px;
+    height: 25px;
+}
+
+span{
+    color: blue;
+    font-weight: bold;
+    font-size: 20px;
+}
